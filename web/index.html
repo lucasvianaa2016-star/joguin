@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asteroid Commander - Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel hud">
+      <h1>Asteroid Commander</h1>
+      <p class="subtitle">Versão Web Complexa (HTML + JS)</p>
+      <div class="stats" id="stats"></div>
+      <div class="controls">
+        <h2>Controles</h2>
+        <ul>
+          <li><strong>W</strong>: acelera</li>
+          <li><strong>A / D</strong>: gira nave</li>
+          <li><strong>Space</strong>: dispara</li>
+          <li><strong>Shift</strong>: dash tático</li>
+          <li><strong>P</strong>: pausa</li>
+          <li><strong>R</strong>: reinicia no game over</li>
+        </ul>
+      </div>
+      <p class="tip">Objetivo: sobreviver às ondas, destruir asteroides e drones, e bater seu recorde.</p>
+    </section>
+    <section class="panel game-area">
+      <canvas id="gameCanvas" width="960" height="600" aria-label="Canvas do jogo"></canvas>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
